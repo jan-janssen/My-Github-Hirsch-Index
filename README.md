@@ -4,7 +4,7 @@
 
 | Username    | Attributed Github Stars | Github Hirsch Index |
 |-------------|------------------------:|------------------------:|
-| [jan-janssen](https://github.com/jan-janssen) | 1023 :star: | 9 :zap: |
+| [jan-janssen](https://github.com/jan-janssen) | 1019 :star: | 9 :zap: |
 
 ## Repositories 
 
