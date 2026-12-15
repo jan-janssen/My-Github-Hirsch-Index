@@ -10,7 +10,7 @@
 
 | Repository | Attributed Github Stars | Total Github Stars |
 |------------|------------------------:|-------------------:|
-| [**pyiron/executorlib**](https://github.com/pyiron/executorlib) | 65 :star: | ![GitHub Repo stars](https://img.shields.io/github/stars/pyiron/executorlib) |
+| [**pyiron/executorlib**](https://github.com/pyiron/executorlib) | 66 :star: | ![GitHub Repo stars](https://img.shields.io/github/stars/pyiron/executorlib) |
 | [**pyiron/pylammpsmpi**](https://github.com/pyiron/pylammpsmpi) | 24 :star: | ![GitHub Repo stars](https://img.shields.io/github/stars/pyiron/pylammpsmpi) |
 | [**pyiron/pyiron_atomistics**](https://github.com/pyiron/pyiron_atomistics) | 24 :star: | ![GitHub Repo stars](https://img.shields.io/github/stars/pyiron/pyiron_atomistics) |
 | [**pyiron/pysqa**](https://github.com/pyiron/pysqa) | 24 :star: | ![GitHub Repo stars](https://img.shields.io/github/stars/pyiron/pysqa) |
@@ -32,7 +32,6 @@
 | [conda-forge/pylammpsmpi-feedstock](https://github.com/conda-forge/pylammpsmpi-feedstock) | 1 :star: | ![GitHub Repo stars](https://img.shields.io/github/stars/conda-forge/pylammpsmpi-feedstock) |
 | [pyiron/pyiron-resources](https://github.com/pyiron/pyiron-resources) | 1 :star: | ![GitHub Repo stars](https://img.shields.io/github/stars/pyiron/pyiron-resources) |
 | [conda-forge/fenics-feedstock](https://github.com/conda-forge/fenics-feedstock) | 1 :star: | ![GitHub Repo stars](https://img.shields.io/github/stars/conda-forge/fenics-feedstock) |
-| [conda-forge/wannierberri-feedstock](https://github.com/conda-forge/wannierberri-feedstock) | 1 :star: | ![GitHub Repo stars](https://img.shields.io/github/stars/conda-forge/wannierberri-feedstock) |
 | [jan-janssen/jan-janssen](https://github.com/jan-janssen/jan-janssen) | 1 :star: | ![GitHub Repo stars](https://img.shields.io/github/stars/jan-janssen/jan-janssen) |
 | [janssenlab/2024-SusMet-Density-Functional-Theory-Lecture](https://github.com/janssenlab/2024-SusMet-Density-Functional-Theory-Lecture) | 1 :star: | ![GitHub Repo stars](https://img.shields.io/github/stars/janssenlab/2024-SusMet-Density-Functional-Theory-Lecture) |
 | [janssenlab/2025-SusMet-Machine-Learning-Workshop](https://github.com/janssenlab/2025-SusMet-Machine-Learning-Workshop) | 1 :star: | ![GitHub Repo stars](https://img.shields.io/github/stars/janssenlab/2025-SusMet-Machine-Learning-Workshop) |
